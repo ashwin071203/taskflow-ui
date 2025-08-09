@@ -1,0 +1,16 @@
+<main class="kanban-board">
+    <div class="column" data-status="todo">
+        <h2><i class="fas fa-clipboard-list"></i> To Do</h2>
+        <div class="tasks" id="todo-tasks" ondrop="drop(event)" ondragover="allowDrop(event)"></div>
+    </div>
+    
+    <div class="column" data-status="in-progress">
+        <h2><i class="fas fa-spinner"></i> In Progress</h2>
+        <div class="tasks" id="in-progress-tasks" ondrop="drop(event)" ondragover="allowDrop(event)"></div>
+    </div>
+    
+    <div class="column" data-status="done">
+        <h2><i class="fas fa-check-circle"></i> Done</h2>
+        <div class="tasks" id="done-tasks" ondrop="drop(event)" ondragover="allowDrop(event)"></div>
+    </div>
+</main>
